@@ -92,3 +92,5 @@ Unit tests under `app/src/test/kotlin/com/notedpad/app/` cover the editor engine
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE).
+
+Copyright © 2026 HenshinOS · Achmadh7.
