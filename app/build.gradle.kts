@@ -24,7 +24,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.notedpad.app"
+        applicationId = "com.henshin.notes"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
