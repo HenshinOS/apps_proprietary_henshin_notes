@@ -6,3 +6,8 @@
 }
 -keep class com.notedpad.app.data.model.** { *; }
 -keep class com.kyant.backdrop.** { *; }
+
+# ML Kit creates its registrars by name. Without their constructors no text is ever found.
+-keep class * implements com.google.firebase.components.ComponentRegistrar {
+    <init>();
+}
